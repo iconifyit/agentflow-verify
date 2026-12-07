@@ -1,1 +1,2 @@
-c
+RESERVED SHARED FILE - owned by neither work item.
+Any change here requires Orchestrator approval and a contract change.
